@@ -1,7 +1,7 @@
 import { useState } from "react";
 import styles from "./App.module.css";
 import { CafeInfo } from "@/components/CafeInfo/CafeInfo";
-import type { Votes, VoteType } from "@/components/types/votes";
+import type { Votes, VoteType } from "@/types/votes";
 import { VoteOptions } from "@/components/VoteOptions/VoteOptions";
 import { VoteStats } from "@/components/VoteStats/VoteStats";
 import { Notification } from "@/components/Notification/Notification";
